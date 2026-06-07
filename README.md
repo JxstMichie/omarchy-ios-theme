@@ -11,7 +11,7 @@ The repo was mostly built on top of this theme
 
 - to Install
 ```bash
-   omarchy-theme-install https://github.com/JxstMichie/omarchy-theme-IOS.git
+   omarchy-theme-install https://github.com/JxstMichie/omarchy-ios-theme.git
 ```
 
 <img width="1366" height="768" alt="image" src="preview/preview1.png" />
